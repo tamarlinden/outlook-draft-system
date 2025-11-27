@@ -1,0 +1,15 @@
+{
+  "name": "outlook-draft-creator",
+  "version": "1.0.0",
+  "description": "מערכת לפתיחת טיוטות מייל ב-Outlook",
+  "main": "outlook-server.js",
+  "scripts": {
+    "start": "node outlook-server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "iconv-lite": "^0.7.0",
+    "multer": "^1.4.5-lts.1"
+  }
+}

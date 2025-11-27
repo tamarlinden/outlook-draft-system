@@ -1,0 +1,35 @@
+# Node modules - חבילות NPM (כבד ולא צריך)
+node_modules/
+
+# קבצים זמניים
+temp_attachments/
+*.vbs
+*.ps1
+
+# Logs - קבצי לוג
+*.log
+npm-debug.log*
+
+# קבצי מערכת של Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# קבצי IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+# קבצי סביבה
+.env
+.env.local
+
+# קבצי lock (אופציונלי - אפשר להשאיר)
+# package-lock.json
+
+# קבצים אישיים
+*.pdf
+*.doc
+*.docx
+test.vbs 
